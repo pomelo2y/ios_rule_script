@@ -5,4 +5,5 @@
 #USER-AGENT,*FindMyiPhone?,Apple
 #IP-CIDR,65.199.22.0/23,Apple
 #IP6-CIDR,2403:300::/32,Apple
-HOST-SUFFIX,localsend.org,localsend
+#localsend
+HOST-SUFFIX,localsend.org,direct
