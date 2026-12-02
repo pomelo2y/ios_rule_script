@@ -6,4 +6,4 @@
 #IP-CIDR,65.199.22.0/23,Apple
 #IP6-CIDR,2403:300::/32,Apple
 #localsend
-HOST-SUFFIX,localsend.org,direct
+HOST-SUFFIX,localsend.org,localsend
